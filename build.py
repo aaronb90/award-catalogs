@@ -74,7 +74,7 @@ class Tables(HTMLParser):
             if tag == "th" and text.lower().startswith("year"):
                 self.has_year = 1
             m = re.match(r"(19|20)\d\d(?!s|\d)", text)
-            if m:
+            if m and not (self.row and self.row["title"]):  # titel als "1917" is geen jaartal
                 self.year = int(m.group())
             self.cell = None
         elif tag == "tr" and self.row:
