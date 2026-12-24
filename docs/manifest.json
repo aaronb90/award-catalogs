@@ -1,0 +1,38 @@
+{
+ "id": "community.awardwinners",
+ "version": "1.1.0",
+ "name": "Award Winners",
+ "description": "BAFTA-, Cannes- en Venetië-winnaars",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "bafta-film",
+   "name": "BAFTA Winner"
+  },
+  {
+   "type": "series",
+   "id": "bafta-series",
+   "name": "BAFTA Winner"
+  },
+  {
+   "type": "movie",
+   "id": "cannes",
+   "name": "Palme d'Or Winner"
+  },
+  {
+   "type": "movie",
+   "id": "venice",
+   "name": "Leone d'oro Winner"
+  }
+ ]
+}
